@@ -1,6 +1,6 @@
 #  Auth System
 
-<p align="center">Um sistema full-stack de autenticação — frontend concluído, backend em desenvolvimento.</p>
+<p align="center">Um sistema front-end de autenticação — frontend concluído, backend em desenvolvimento.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
